@@ -136,7 +136,7 @@ Historical coding-time snapshot; activity duration is not a measure of software 
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 February 2022 - To: 30 November 2026
+From: 16 February 2022 - To: 01 December 2026
 
 Total Time: 476 hrs 42 mins
 
